@@ -8,7 +8,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/charulakshmi-s-55736231b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:charulakshmi2912@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://leetcode.com/u/Charulakshmi/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 </p>
 
@@ -20,7 +19,7 @@ I'm a third-year Computer Science (AI & ML) student at **SRM Institute of Scienc
 
 - 🤖 **Agentic AI Intern @ Indium Software (Jun–Jul 2026):** built multi-agent automation systems on the Kognitos platform, including a 6-agent FP&A system
 - 🏆 **Top 40 finalist**, ZeAI #MadeInIndia Hackathon 2026 with **AgriCarbon**
-- ☕ Currently: DSA in Java, backend development with Spring Boot, and AWS
+- ☕ Currently: backend development with Spring Boot and AWS
 - 🎯 Open to **SDE** and **AI/ML** internship opportunities
 
 ---
@@ -43,7 +42,6 @@ I'm a third-year Computer Science (AI & ML) student at **SRM Institute of Scienc
 | [**AgriCarbon**](https://github.com/Charulakshmi-29/AgriCarbon) | AI agents verify soil-carbon claims for smallholder farmers; Top 40 at ZeAI #MadeInIndia Hackathon | Python, FastAPI, React, Sentinel-2 |
 | **AI Incident Triage Agent** | Detects log anomalies, groups recurring incidents and suggests root causes | Python, LogBERT, DBSCAN, RAG |
 | **Smart Diet Recommendation** | MLP classifier for personalised diets, 91–93% accuracy, served via REST API | TensorFlow, Flask, Streamlit |
-| [**DSA in Java**](https://leetcode.com/u/Charulakshmi/) | Daily DSA practice on LeetCode | Java |
 
 ---
 
