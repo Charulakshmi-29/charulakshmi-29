@@ -41,7 +41,7 @@ I'm a third-year Computer Science (AI & ML) student at **SRM Institute of Scienc
 | --- | --- | --- |
 | [**AgriCarbon**](https://github.com/Charulakshmi-29/AgriCarbon) | AI agents verify soil-carbon claims for smallholder farmers; Top 40 at ZeAI #MadeInIndia Hackathon | Python, FastAPI, React, Sentinel-2 |
 | **AI Incident Triage Agent** | Detects log anomalies, groups recurring incidents and suggests root causes | Python, LogBERT, DBSCAN, RAG |
-| **Smart Diet Recommendation** | MLP classifier for personalised diets, 91–93% accuracy, served via REST API | TensorFlow, Flask, Streamlit |
+| [**Smart Diet Recommendation**](https://github.com/Charulakshmi-29/Smart_Diet_Recommendation-_System) | MLP diet classifier (88.4% test accuracy) benchmarked against XGBoost and SVM, served via Flask API and Streamlit | TensorFlow, Flask, Streamlit |
 
 ---
 
